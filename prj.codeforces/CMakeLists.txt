@@ -1,0 +1,30 @@
+cmake_minimum_required(VERSION 3.20)
+
+project(misis2026f-cpp)
+set_property(GLOBAL PROPERTY USE_FOLDERS ON)
+set_property(GLOBAL PROPERTY PREDEFINED_TARGETS_FOLDER "cmake")
+
+set(CMAKE_CXX_STANDARD 20)
+
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/bin)
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_DEBUG ${CMAKE_CURRENT_SOURCE_DIR}/bin.dbg)
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_RELEASE ${CMAKE_CURRENT_SOURCE_DIR}/bin.rel)
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY_RELWITHDEBINFO ${CMAKE_CURRENT_SOURCE_DIR}/bin.relwithdbg)
+
+include_directories(prj.thirdparty)
+add_executable(1872a 1872a.cpp)
+add_executable(1352 1352.cpp)
+add_executable(1000 1000.cpp)
+add_executable(978b 978b.cpp)
+add_executable(978a 978a.cpp)
+add_executable(617 617.cpp)
+add_executable(271 271.cpp)
+add_executable(263 263.cpp)
+add_executable(90 90.cpp)
+add_executable(80000 80000.cpp)
+add_executable(complex complex.cpp)
+add_executable(f1 f1.cpp)
+add_executable(gjh gjh.py)
+add_executable(p p.cpp)
+add_executable(пп пп.py)
+
