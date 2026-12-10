@@ -1,4 +1,4 @@
-STAMP: 20261210-081600
+STAMP: 20261210-105310
 ERROR: file codeforces.id is absent
 ERROR: file .gitignore is absent
 ERROR: file CMakeLists.txt is absent
@@ -24,16 +24,24 @@ ERROR: file prj.codeforces/1585a.cpp is absent
 ERROR: file prj.codeforces/1680b.cpp is absent
 ERROR: file prj.codeforces/1692c.cpp is absent
 ERROR: file prj.codeforces/1701a.cpp is absent
-ERROR: file prj.labs/stacka/CMakeLists.txt is absent
-ERROR: file prj.labs/queuea/CMakeLists.txt is absent
-ERROR: file prj.labs/stackl/CMakeLists.txt is absent
-ERROR: file prj.labs/queuel/CMakeLists.txt is absent
+ERROR: file prj.labs/arrayd/arrayd.hpp is absent
 ERROR: file prj.labs/arrayd/CMakeLists.txt is absent
-ERROR: file prj.test/complex_test.cpp is absent
-ERROR: file prj.test/rational_test.cpp is absent
+ERROR: file prj.labs/arrayt/arrayt.hpp is absent
+ERROR: file prj.labs/arrayt/CMakeLists.txt is absent
+ERROR: file prj.labs/queuea/CMakeLists.txt is absent
+ERROR: file prj.labs/queuea/queuea.hpp is absent
+ERROR: file prj.labs/queuel/CMakeLists.txt is absent
+ERROR: file prj.labs/queuel/queuel.hpp is absent
+ERROR: file prj.labs/stacka/CMakeLists.txt is absent
+ERROR: file prj.labs/stacka/stacka.hpp is absent
+ERROR: file prj.labs/stackl/CMakeLists.txt is absent
+ERROR: file prj.labs/stackl/stackl.hpp is absent
 ERROR: file prj.test/arrayd_test.cpp is absent
+ERROR: file prj.test/arrayt_test.cpp is absent
+ERROR: file prj.test/complex_test.cpp is absent
 ERROR: file prj.test/queuea_test.cpp is absent
 ERROR: file prj.test/queuel_test.cpp is absent
+ERROR: file prj.test/rational_test.cpp is absent
 ERROR: file prj.test/stacka_test.cpp is absent
 ERROR: file prj.test/stackl_test.cpp is absent
 ERROR: CMake generator failed
@@ -53,6 +61,7 @@ ERROR: lab complex_io - test build failed
 ERROR: lab rational - test build failed
 ERROR: lab rational_io - test build failed
 ERROR: lab arrayd - test build failed
+ERROR: lab arrayt - test build failed
 ERROR: lab stackl - test build failed
 ERROR: lab stacka - test build failed
 ERROR: lab queuea - test build failed
