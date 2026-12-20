@@ -15,4 +15,4 @@ include_directories(prj.thirdparty)
 include_directories(prj.labs)
 
 add_subdirectory(prj.labs)
-
+add subdirectory(prj.test)
