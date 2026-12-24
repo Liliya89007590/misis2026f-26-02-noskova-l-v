@@ -1,4 +1,4 @@
-STAMP: 20261224-102443
+STAMP: 20261224-140848
 ERROR: codeforces id is wrong
 ERROR: file prj.codeforces/1721b.cpp is absent
 ERROR: file prj.codeforces/1512c.cpp is absent
@@ -15,7 +15,6 @@ ERROR: file prj.labs/arrayt/arrayt.hpp is absent
 ERROR: file prj.labs/arrayt/CMakeLists.txt is absent
 ERROR: file prj.labs/queuel/CMakeLists.txt is absent
 ERROR: file prj.labs/queuel/queuel.hpp is absent
-ERROR: file .h. is absent
 ERROR: file prj.test/arrayd_test.cpp is absent
 ERROR: file prj.test/arrayt_test.cpp is absent
 ERROR: file prj.test/queuel_test.cpp is absent

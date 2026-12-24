@@ -125,14 +125,14 @@ Release/D:/projects/misis2026f-check/misis2026f-26-02-noskova-l-v/bin.check/doct
 Release/D:/projects/misis2026f-check/misis2026f-26-02-noskova-l-v/bin.check/doctest_stackl_m.exe.exe
 12/17 Test #17: doctest_stackl_m .................***Not Run   0.00 sec
 13/17 Test  #7: doctest_rational .................***Failed    0.24 sec
-14/17 Test  #9: doctest_rational_m ...............   Passed    0.14 sec
-15/17 Test #14: doctest_stacka ...................   Passed    0.09 sec
+14/17 Test  #9: doctest_rational_m ...............   Passed    0.13 sec
+15/17 Test #14: doctest_stacka ...................   Passed    0.08 sec
 16/17 Test  #8: doctest_rational_io ..............***Failed    0.19 sec
 17/17 Test #15: doctest_stacka_m .................***Failed    0.04 sec
 
 12% tests passed, 15 tests failed out of 17
 
-Total Test time (real) =   0.41 sec
+Total Test time (real) =   0.37 sec
 
 The following tests FAILED:
 	  1 - doctest_arrayd (Not Run)
