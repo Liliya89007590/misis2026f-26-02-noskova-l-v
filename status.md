@@ -1,4 +1,4 @@
-STAMP: 20261223-224927
+STAMP: 20261224-094440
 ERROR: codeforces id is wrong
 ERROR: file prj.codeforces/1721b.cpp is absent
 ERROR: file prj.codeforces/1512c.cpp is absent
@@ -37,4 +37,4 @@ ERROR: lab arrayd_m - test build failed
 ERROR: lab stackl_m - test build failed
 STATUS: lab stacka_m - test-failed
 ERROR: lab queuea_m - test build failed
-ERROR: lab queuea_m - test build failed
+ERROR: lab queuel_m - test build failed
